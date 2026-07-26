@@ -1,0 +1,162 @@
+[
+  {
+    "id": "apple",
+    "name": "Apples",
+    "aliases": ["apple", "apples", "red apple", "green apple"],
+    "category": "Fruits & Vegetables",
+    "aisle": "Aisle 1",
+    "shelf": "Shelf 1"
+  },
+  {
+    "id": "banana",
+    "name": "Bananas",
+    "aliases": ["banana", "bananas"],
+    "category": "Fruits & Vegetables",
+    "aisle": "Aisle 1",
+    "shelf": "Shelf 2"
+  },
+  {
+    "id": "milk",
+    "name": "Milk",
+    "aliases": ["milk", "fresh milk", "dairy milk"],
+    "category": "Dairy",
+    "aisle": "Aisle 2",
+    "shelf": "Shelf 3"
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese",
+    "aliases": ["cheese", "cheddar", "cheddar cheese"],
+    "category": "Dairy",
+    "aisle": "Aisle 2",
+    "shelf": "Shelf 4"
+  },
+  {
+    "id": "detergent",
+    "name": "Detergent",
+    "aliases": ["detergent", "washing powder", "laundry detergent", "laundry powder"],
+    "category": "Household",
+    "aisle": "Aisle 3",
+    "shelf": "Shelf 5"
+  },
+  {
+    "id": "soap",
+    "name": "Soap",
+    "aliases": ["soap", "bar soap", "hand soap"],
+    "category": "Household",
+    "aisle": "Aisle 3",
+    "shelf": "Shelf 6"
+  },
+  {
+    "id": "bread",
+    "name": "Bread",
+    "aliases": ["bread", "loaf", "loaf of bread", "white bread"],
+    "category": "Bakery",
+    "aisle": "Aisle 4",
+    "shelf": "Shelf 7"
+  },
+  {
+    "id": "eggs",
+    "name": "Eggs",
+    "aliases": ["egg", "eggs"],
+    "category": "Dairy",
+    "aisle": "Aisle 2",
+    "shelf": "Shelf 8"
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "aliases": ["rice", "white rice", "basmati rice"],
+    "category": "Grains & Staples",
+    "aisle": "Aisle 5",
+    "shelf": "Shelf 9"
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "aliases": ["sugar", "white sugar", "brown sugar"],
+    "category": "Grains & Staples",
+    "aisle": "Aisle 5",
+    "shelf": "Shelf 10"
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "aliases": ["salt", "table salt"],
+    "category": "Grains & Staples",
+    "aisle": "Aisle 5",
+    "shelf": "Shelf 11"
+  },
+  {
+    "id": "chicken",
+    "name": "Chicken",
+    "aliases": ["chicken", "chicken breast", "chicken meat"],
+    "category": "Meat & Poultry",
+    "aisle": "Aisle 6",
+    "shelf": "Shelf 12"
+  },
+  {
+    "id": "toothpaste",
+    "name": "Toothpaste",
+    "aliases": ["toothpaste", "tooth paste"],
+    "category": "Personal Care",
+    "aisle": "Aisle 7",
+    "shelf": "Shelf 13"
+  },
+  {
+    "id": "shampoo",
+    "name": "Shampoo",
+    "aliases": ["shampoo"],
+    "category": "Personal Care",
+    "aisle": "Aisle 7",
+    "shelf": "Shelf 14"
+  },
+  {
+    "id": "cooking_oil",
+    "name": "Cooking Oil",
+    "aliases": ["cooking oil", "oil", "vegetable oil", "sunflower oil"],
+    "category": "Grains & Staples",
+    "aisle": "Aisle 5",
+    "shelf": "Shelf 15"
+  },
+  {
+    "id": "tomato",
+    "name": "Tomatoes",
+    "aliases": ["tomato", "tomatoes"],
+    "category": "Fruits & Vegetables",
+    "aisle": "Aisle 1",
+    "shelf": "Shelf 16"
+  },
+  {
+    "id": "onion",
+    "name": "Onions",
+    "aliases": ["onion", "onions"],
+    "category": "Fruits & Vegetables",
+    "aisle": "Aisle 1",
+    "shelf": "Shelf 17"
+  },
+  {
+    "id": "juice",
+    "name": "Fruit Juice",
+    "aliases": ["juice", "fruit juice", "orange juice"],
+    "category": "Beverages",
+    "aisle": "Aisle 8",
+    "shelf": "Shelf 18"
+  },
+  {
+    "id": "water",
+    "name": "Bottled Water",
+    "aliases": ["water", "bottled water", "mineral water"],
+    "category": "Beverages",
+    "aisle": "Aisle 8",
+    "shelf": "Shelf 19"
+  },
+  {
+    "id": "tissue",
+    "name": "Tissue Paper",
+    "aliases": ["tissue", "tissue paper", "toilet paper", "toilet roll"],
+    "category": "Household",
+    "aisle": "Aisle 3",
+    "shelf": "Shelf 20"
+  }
+]

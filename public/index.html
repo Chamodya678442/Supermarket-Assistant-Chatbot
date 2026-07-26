@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Supermarket Assistant Chatbot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">🛒</span>
+        <div>
+          <h1>Supermarket Assistant</h1>
+          <p>Tell me what you need <span class="dash">&mdash;</span> I'll find the shelf.</p>
+        </div>
+      </div>
+      <button id="browseBtn" class="ghost-btn" type="button"><span>🗂️</span> Browse products</button>
+    </header>
+
+    <main class="content">
+      <!-- Chat panel -->
+      <section class="chat-panel">
+        <div class="chat-panel-title">
+          <span class="pulse-dot"></span> Live assistant
+        </div>
+        <div id="chatWindow" class="chat-window">
+          <div class="message bot">
+            <div class="avatar">🤖</div>
+            <div class="bubble">
+              Hi! I'm your supermarket assistant. Type the list of goods you're looking for
+              (e.g. <em>"I want to buy apples, milk, and detergent"</em>) and I'll tell you
+              which shelf each item is on.
+            </div>
+          </div>
+        </div>
+
+        <div class="quick-chips" id="quickChips">
+          <button class="chip" type="button">🍎 I want to buy apples, milk, and detergent.</button>
+          <button class="chip" type="button">🍞 Where can I find bread, eggs and toothpaste?</button>
+          <button class="chip" type="button">🌾 I need rice, sugar, salt and cooking oil.</button>
+        </div>
+
+        <form id="chatForm" class="chat-input-row">
+          <input
+            id="chatInput"
+            type="text"
+            autocomplete="off"
+            placeholder="Type the goods you want to buy..."
+            aria-label="Type the goods you want to buy"
+          />
+          <button type="submit" class="send-btn"><span>Send</span> 🚀</button>
+        </form>
+      </section>
+
+      <!-- Shelf list / receipt panel -->
+      <section class="list-panel" id="listPanel">
+        <div class="list-panel-header">
+          <h2>🧾 Your Shelf List <span id="itemCount" class="count-badge hidden">0</span></h2>
+          <div class="list-panel-actions">
+            <button id="clearBtn" class="ghost-btn small hidden" type="button">Clear</button>
+            <button id="printBtn" class="primary-btn" type="button" disabled>🖨️ Print</button>
+          </div>
+        </div>
+
+        <div id="printArea">
+          <div class="print-heading hidden" id="printHeading">
+            <h3>Supermarket Assistant &mdash; Shelf List</h3>
+            <p id="printDate"></p>
+          </div>
+          <div class="empty-state" id="emptyState">
+            <div class="empty-illustration">🛍️</div>
+            <p>Your matched items will appear here as a printable shelf list.</p>
+          </div>
+          <table id="shelfTable" class="shelf-table hidden">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Aisle</th>
+                <th>Shelf</th>
+              </tr>
+            </thead>
+            <tbody id="shelfTableBody"></tbody>
+          </table>
+          <div id="notFoundArea" class="not-found-area hidden"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Browse-all-products modal -->
+  <div id="browseModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>All Products &amp; Shelves</h2>
+        <button id="closeBrowseBtn" class="icon-btn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <table class="shelf-table">
+          <thead>
+            <tr><th>Item</th><th>Category</th><th>Aisle</th><th>Shelf</th></tr>
+          </thead>
+          <tbody id="browseTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
